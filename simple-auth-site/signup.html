@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign up | SimpleSite</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body class="auth-page">
+  <header class="navbar">
+    <a class="brand" href="index.html">SimpleSite</a>
+    <nav><a href="index.html">Home</a><a href="login.html">Login</a></nav>
+  </header>
+  <main class="auth-wrap">
+    <form class="auth-card" id="signupForm">
+      <p class="eyebrow">GET STARTED</p>
+      <h1>Create account</h1>
+      <p class="muted">It only takes a minute.</p>
+      <label for="signupName">Full name</label>
+      <input id="signupName" name="name" type="text" placeholder="Your name" required minlength="2">
+      <label for="signupEmail">Email address</label>
+      <input id="signupEmail" name="email" type="email" placeholder="you@example.com" required>
+      <label for="signupPassword">Password</label>
+      <input id="signupPassword" name="password" type="password" placeholder="At least 6 characters" required minlength="6">
+      <button class="button primary full" type="submit">Create account</button>
+      <p class="form-message" id="signupMessage" aria-live="polite"></p>
+      <p class="switch-link">Already have an account? <a href="login.html">Log in</a></p>
+    </form>
+  </main>
+  <footer>© <span id="year"></span> SimpleSite</footer>
+</body>
+</html>

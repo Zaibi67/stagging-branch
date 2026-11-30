@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | SimpleSite</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body class="auth-page">
+  <header class="navbar">
+    <a class="brand" href="index.html">SimpleSite</a>
+    <nav><a href="index.html">Home</a><a href="signup.html">Sign up</a></nav>
+  </header>
+  <main class="auth-wrap">
+    <form class="auth-card" id="loginForm">
+      <p class="eyebrow">WELCOME BACK</p>
+      <h1>Log in</h1>
+      <p class="muted">Enter your details to continue.</p>
+      <label for="loginEmail">Email address</label>
+      <input id="loginEmail" name="email" type="email" placeholder="you@example.com" required>
+      <label for="loginPassword">Password</label>
+      <input id="loginPassword" name="password" type="password" placeholder="Your password" required minlength="6">
+      <button class="button primary full" type="submit">Log in</button>
+      <p class="form-message" id="loginMessage" aria-live="polite"></p>
+      <p class="switch-link">Don't have an account? <a href="signup.html">Sign up</a></p>
+    </form>
+  </main>
+  <footer>© <span id="year"></span> SimpleSite</footer>
+</body>
+</html>
